@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(#1c283d, #344763);
+  color: #172338;
+  font: 1rem/1.5 "Segoe UI", sans-serif;
+}
+
+main {
+  width: min(90%, 36rem);
+  margin: auto;
+  padding-top: 10vh;
+}
+
+h1 {
+  text-align: center;
+  font-weight: 500;
+  color: white;
+}
+
+section {
+  display: grid;
+  grid-template-columns: 35% 1fr;
+  align-items: center;
+  gap: 1rem;
+  padding: clamp(1rem, 5vw, 2rem);
+  background: #f4f6fa;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px #10192a40;
+}
+
+.textfield, button, #box {
+  font: inherit;
+  border: 1px solid #79879d;
+  border-radius: 5px;
+  padding: 0.4rem 0.75rem;
+}
+
+.textfield {
+  width: 100%;
+  min-width: 0;
+}
+
+.checkbox {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  accent-color: #244b80;
+}
+
+button {
+  grid-column: 1 / -1;
+  justify-self: start;
+  background: #244b80;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #18365d;
+}
+
+#box {
+  grid-column: 1 / -1;
+  min-height: 3rem;
+  overflow-wrap: anywhere;
+}
